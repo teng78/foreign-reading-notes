@@ -1,0 +1,7 @@
+interface:
+  display_name: "Foreign Reading Notes"
+  short_description: "生成双语外刊精读批注 PDF"
+  brand_color: "#4D77C8"
+  default_prompt: "Use $foreign-reading-notes to turn this English article into verified bilingual annotated reading notes."
+policy:
+  allow_implicit_invocation: true

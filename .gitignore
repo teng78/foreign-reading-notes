@@ -1,0 +1,27 @@
+.venv/
+.typst-cache/
+.reference-src/
+tmp/
+__pycache__/
+*.py[cod]
+
+# Local instructions, signature, reference material and reading assignments
+/AGENTS.md
+/signature.local.txt
+/references/samples/
+/docs/superpowers/
+/作业/
+/文本/
+/input/*
+!/input/demo-last-bus.md
+!/input/demo-last-bus.analysis.json
+!/input/demo-slow-reading.md
+!/input/demo-slow-reading.analysis.json
+
+# Only the reviewed, cropped README preview is public.
+/output/*
+!/output/showcase/
+/output/showcase/*
+!/output/showcase/last-bus.png
+.env
+.env.*

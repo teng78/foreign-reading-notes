@@ -1,0 +1,146 @@
+{
+  "schema_version": "1.0",
+  "title": "The Last Bus",
+  "source": {
+    "path": "input/demo-last-bus.md",
+    "format": "md"
+  },
+  "paragraphs": [
+    {
+      "id": "p1",
+      "original": "The last bus leaves the hospital at 9:55 p.m. The evening shift ends at ten. On paper, the hospital is well served. In practice, the nurses who keep it running have just missed the bus.",
+      "translation": "末班车晚上九点五十五分从医院发车。晚班十点才结束。单看线路图，医院的公交很方便。可到了下班时，维持医院运转的护士们刚好错过了末班车。",
+      "main_idea": "公交线路覆盖了医院，发车时间却错开了护士的下班时间。",
+      "role": "用相差五分钟的两个时刻开篇。",
+      "logic": "先看线路，再看谁能坐上车。",
+      "annotations": [
+        {
+          "id": "p1-a1",
+          "type": "logic",
+          "start": 77,
+          "end": 85,
+          "quote": "On paper",
+          "note": "按纸面条件看。与下句 In practice 对读，结论随之翻转。",
+          "side": "right"
+        },
+        {
+          "id": "p1-a2",
+          "type": "uncommon_sense",
+          "start": 103,
+          "end": 114,
+          "quote": "well served",
+          "note": "这里指公交便利。Buses serve the hospital 意为有公交车途经医院。",
+          "side": "left"
+        },
+        {
+          "id": "p1-a3",
+          "type": "collocation",
+          "start": 170,
+          "end": 184,
+          "quote": "missed the bus",
+          "note": "错过公交。这个短语也能表示错失良机，恰好呼应下文的工作机会。",
+          "side": "right"
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "original": "A dot on a map tells us where a bus stops. What it cannot tell us is who can catch it. For a nurse on an hourly wage, the difference between the two may amount to an hour’s pay for a taxi home.",
+      "translation": "地图上的一个点能告诉我们公交车停在哪儿，却说不出谁能赶上它。对按小时领薪的护士来说，这两者的差别，可能就是打车回家要花掉一小时的工资。",
+      "main_idea": "地图能标出车站，却无法呈现错过末班车的代价。",
+      "role": "把抽象的出行难题换算成一小时的工资。",
+      "logic": "从地点转向人，再算一笔账。",
+      "annotations": [
+        {
+          "id": "p2-a1",
+          "type": "sentence_structure",
+          "start": 69,
+          "end": 85,
+          "quote": "who can catch it",
+          "note": "What 从句作主语，is 后接这个表语从句。问词从 where 换成了 who。",
+          "side": "right"
+        },
+        {
+          "id": "p2-a2",
+          "type": "collocation",
+          "start": 102,
+          "end": 116,
+          "quote": "an hourly wage",
+          "note": "按小时计的工资。下文把一趟车费换算成了工作时间。",
+          "side": "left"
+        },
+        {
+          "id": "p2-a3",
+          "type": "expression",
+          "start": 181,
+          "end": 192,
+          "quote": "a taxi home",
+          "note": "take a taxi home 意为打车回家。home 作副词，前面不用 to。",
+          "side": "right"
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "original": "Suppose the bus left ten minutes later. Without adding a single stop, the city could put a job at the hospital within reach of someone who cannot afford a car.",
+      "translation": "假如末班车晚十分钟发车呢？这样一来，市里连一座车站都不用增设，就能让买不起车的人也有机会到医院工作。",
+      "main_idea": "微调发车时间就可能让更多人有机会在医院工作。",
+      "role": "提出只改时间、不增站点的方案。",
+      "logic": "假设条件，推演影响。",
+      "annotations": [
+        {
+          "id": "p3-a1",
+          "type": "grammar",
+          "start": 0,
+          "end": 20,
+          "quote": "Suppose the bus left",
+          "note": "left 用过去式提出假设，与后文 could 呼应。事情尚未发生。",
+          "side": "left"
+        },
+        {
+          "id": "p3-a2",
+          "type": "expression",
+          "start": 111,
+          "end": 126,
+          "quote": "within reach of",
+          "note": "put A within reach of B 让 B 有机会得到 A。这里能触及的是工作机会。",
+          "side": "left"
+        }
+      ]
+    },
+    {
+      "id": "p4",
+      "original": "When planners next sit down to redraw the map, they might start with a smaller revision. Change one number on the timetable.",
+      "translation": "下次规划人员坐下来重画线路图时，或许可以先做个更小的改动。把时刻表上的一个数字改一改。",
+      "main_idea": "把时刻表也纳入交通规划。",
+      "role": "用一个短促的祈使句收尾。",
+      "logic": "回扣开篇的 9:55。",
+      "annotations": [
+        {
+          "id": "p4-a1",
+          "type": "difficult_word",
+          "start": 79,
+          "end": 87,
+          "quote": "revision",
+          "note": "修订、改动。a smaller revision 先卖个关子，下一句才揭晓改什么。",
+          "side": "right"
+        },
+        {
+          "id": "p4-a2",
+          "type": "logic",
+          "start": 96,
+          "end": 106,
+          "quote": "one number",
+          "note": "从重画一张图收束到改一个数字。祈使句把建议落到行动上。",
+          "side": "left"
+        }
+      ]
+    }
+  ],
+  "global_summary": {
+    "main_idea": "评估公交是否便利，除了看站点设在哪里，还要看乘客下班时有没有车。",
+    "structure": "五分钟的错位 → 一小时的车费 → 晚发十分钟的设想 → 改动时刻表。",
+    "author_attitude": "作者关注轮班工人的处境，用克制的反讽质疑只看线路图的规划方式。",
+    "reflection": "如果末班车晚发十分钟，另一端的乘客会错过换乘吗？你会向谁收集哪些时间数据？"
+  }
+}

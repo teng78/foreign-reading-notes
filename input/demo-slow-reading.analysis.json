@@ -1,0 +1,105 @@
+{
+  "schema_version": "1.0",
+  "title": "Why Slow Reading Still Matters",
+  "source": {
+    "path": "input/demo-slow-reading.md",
+    "format": "md"
+  },
+  "paragraphs": [
+    {
+      "id": "p1",
+      "original": "When every screen competes for attention, reading can become a race to extract the point and move on. That habit is efficient for checking a schedule, but it is less useful when an argument depends on tone, qualification, and evidence. Slow reading begins with a simple decision: stay with a paragraph long enough to notice how it works.",
+      "translation": "当每一块屏幕都在争夺注意力时，阅读很容易变成一场提取要点后迅速离开的竞赛。这种习惯适合高效查看日程，却不适合处理依赖语气、限定和证据的论证。慢读始于一个简单决定：在一个段落上停留足够久，看清它如何运作。",
+      "main_idea": "慢读用于理解论证如何运作，而不只是提取信息。",
+      "role": "从快节奏阅读的局限切入，提出全文主张。",
+      "logic": "现实背景 -> 局限对比 -> 核心定义。",
+      "annotations": [
+        {"id": "p1-a1", "type": "collocation", "start": 18, "end": 40, "quote": "competes for attention", "note": "compete for attention：争夺注意力；常用来写信息环境。", "side": "left"},
+        {"id": "p1-a2", "type": "expression", "start": 61, "end": 100, "quote": "a race to extract the point and move on", "note": "隐喻：把速读写成“抢到要点便离场”的竞赛。", "side": "right"},
+        {"id": "p1-a3", "type": "sentence_structure", "start": 190, "end": 234, "quote": "depends on tone, qualification, and evidence", "note": "depends on 后接三项并列；qualification 指限制结论适用范围的表述。", "side": "left"},
+        {"id": "p1-a4", "type": "expression", "start": 280, "end": 336, "quote": "stay with a paragraph long enough to notice how it works", "note": "stay with 在此不是“和……待在一起”，而是持续专注、不急着跳过。", "side": "right"}
+      ]
+    },
+    {
+      "id": "p2",
+      "original": "The first reward is lexical precision. A familiar word may carry an unfamiliar sense, and a modest phrase may do more argumentative work than a dramatic adjective. Instead of copying isolated definitions, a careful reader asks what the word means here, what it modifies, and what would change if the writer had chosen a near synonym.",
+      "translation": "第一项收获是词义的精确把握。一个熟悉的词可能承载陌生义项，一个不起眼的短语也可能比夸张的形容词承担更多论证功能。细心的读者不会抄录孤立释义，而会追问这个词在此处是什么意思、修饰什么，以及作者若换成近义词会改变什么。",
+      "main_idea": "语境中的词义和搭配比孤立释义更重要。",
+      "role": "给出慢读的第一项具体收益：词汇辨析。",
+      "logic": "主题句 -> 两个例证 -> 可操作的提问法。",
+      "annotations": [
+        {"id": "p2-a1", "type": "difficult_word", "start": 20, "end": 37, "quote": "lexical precision", "note": "lexical 指“词汇层面的”；lexical precision 即用词与释义的精确度。", "side": "left"},
+        {"id": "p2-a2", "type": "uncommon_sense", "start": 59, "end": 84, "quote": "carry an unfamiliar sense", "note": "carry 在此为“带有、承载”；sense 是“词义/义项”，不是感官。", "side": "right"},
+        {"id": "p2-a3", "type": "collocation", "start": 118, "end": 136, "quote": "argumentative work", "note": "do argumentative work：在论证中发挥作用、推进说理。", "side": "left"},
+        {"id": "p2-a4", "type": "logic", "start": 164, "end": 203, "quote": "Instead of copying isolated definitions", "note": "Instead of 引出被否定的旧方法，后文三个 what 问句给出替代策略。", "side": "right"},
+        {"id": "p2-a5", "type": "difficult_word", "start": 320, "end": 332, "quote": "near synonym", "note": "near synonym：近义但并非完全同义的词；替换测试能显出语义差别。", "side": "left"}
+      ]
+    },
+    {
+      "id": "p3",
+      "original": "Sentence structure offers a second layer of evidence. In a long sentence, the main clause may state the author's commitment while subordinate clauses limit its scope, concede an objection, or identify a condition. Once readers separate that backbone from its modifiers, complexity becomes information rather than noise.",
+      "translation": "句子结构提供了第二层证据。在长句中，主句可能表明作者真正承诺的判断，而从句则限制其范围、承认反方意见或说明条件。一旦读者把这个骨架与修饰成分分开，复杂性便会成为信息，而不是噪音。",
+      "main_idea": "拆分主干和从句能把长句的复杂性转化为信息。",
+      "role": "由词汇层推进到句法层，扩展精读方法。",
+      "logic": "层次递进 -> 结构分工 -> 方法结果。",
+      "annotations": [
+        {"id": "p3-a1", "type": "grammar", "start": 78, "end": 89, "quote": "main clause", "note": "主句承载作者核心断言；先找谓语 state，再判断其承诺强度。", "side": "left"},
+        {"id": "p3-a2", "type": "grammar", "start": 130, "end": 149, "quote": "subordinate clauses", "note": "从句与主句分工：这里并列承担限范围、让步和条件三种功能。", "side": "right"},
+        {"id": "p3-a3", "type": "expression", "start": 167, "end": 187, "quote": "concede an objection", "note": "concede an objection：承认反方质疑有一定道理，常见于让步论证。", "side": "left"},
+        {"id": "p3-a4", "type": "sentence_structure", "start": 227, "end": 268, "quote": "separate that backbone from its modifiers", "note": "that backbone 回指主句；from its modifiers 构成 separate A from B。", "side": "right"},
+        {"id": "p3-a5", "type": "expression", "start": 270, "end": 318, "quote": "complexity becomes information rather than noise", "note": "rather than 构成鲜明对照：复杂并非障碍，而是可解释的信号。", "side": "left"}
+      ]
+    },
+    {
+      "id": "p4",
+      "original": "Translation is most useful when it records this reasoning instead of replacing it. A good Chinese version should preserve the relationship between claims, not merely produce a fluent sentence. Comparing the original with the translation also exposes small omissions, especially negatives, modal verbs, and connective phrases that quietly control the argument.",
+      "translation": "翻译在记录上述推理过程、而非取代它时最有用。好的中文译文应保留各项主张之间的关系，而不只是产出流畅句子。把原文和译文对照，还会暴露细小遗漏，尤其是否定词、情态动词和那些悄然控制论证走向的连接表达。",
+      "main_idea": "翻译应保存论证关系，并用于反查细节遗漏。",
+      "role": "说明双语对照在精读中的正确位置。",
+      "logic": "限定用途 -> 质量标准 -> 对照带来的诊断价值。",
+      "annotations": [
+        {"id": "p4-a1", "type": "logic", "start": 35, "end": 81, "quote": "records this reasoning instead of replacing it", "note": "instead of 划定边界：翻译服务于推理记录，不能代替原文分析。", "side": "left"},
+        {"id": "p4-a2", "type": "collocation", "start": 113, "end": 153, "quote": "preserve the relationship between claims", "note": "preserve the relationship：保留关系；claims 在议论文中指可争辩的主张。", "side": "right"},
+        {"id": "p4-a3", "type": "expression", "start": 242, "end": 265, "quote": "exposes small omissions", "note": "expose omissions：暴露遗漏；比 find 更强调原先不易察觉。", "side": "left"},
+        {"id": "p4-a4", "type": "grammar", "start": 289, "end": 300, "quote": "modal verbs", "note": "情态动词表达可能性、义务或推断强度，漏译会改变作者立场。", "side": "right"},
+        {"id": "p4-a5", "type": "expression", "start": 330, "end": 358, "quote": "quietly control the argument", "note": "quietly 为隐喻性副词：连接词不醒目，却决定论证方向。", "side": "left"}
+      ]
+    },
+    {
+      "id": "p5",
+      "original": "Critics of slow reading sometimes assume that it requires treating every sentence as equally important. It does not. Skilled readers change speed: they pause over a definition, move quickly through an example, and return to a sentence that reorganizes the discussion. Selective attention, rather than uniform slowness, is the real discipline.",
+      "translation": "慢读的批评者有时以为，慢读要求把每句话都看得同等重要。事实并非如此。熟练读者会调整速度：在定义处停顿，快速略过例子，再返回那句重新组织讨论的话。真正的训练是选择性注意，而不是从头到尾同样缓慢。",
+      "main_idea": "慢读不是匀速阅读，而是有选择地调整速度。",
+      "role": "回应潜在反对意见，修正对慢读的误解。",
+      "logic": "提出误解 -> 直接否定 -> 行为例证 -> 重申定义。",
+      "annotations": [
+        {"id": "p5-a1", "type": "sentence_structure", "start": 58, "end": 102, "quote": "treating every sentence as equally important", "note": "requires 后接动名词；treat A as B 表示“把 A 视为 B”。", "side": "left"},
+        {"id": "p5-a2", "type": "expression", "start": 133, "end": 145, "quote": "change speed", "note": "change speed 概括下文 pause / move quickly / return 三个动作。", "side": "right"},
+        {"id": "p5-a3", "type": "collocation", "start": 152, "end": 175, "quote": "pause over a definition", "note": "pause over：在某处停下来细看；over 表示围绕该内容。", "side": "left"},
+        {"id": "p5-a4", "type": "expression", "start": 240, "end": 266, "quote": "reorganizes the discussion", "note": "reorganize the discussion：改变论述框架或把前文重新归类。", "side": "right"},
+        {"id": "p5-a5", "type": "logic", "start": 268, "end": 317, "quote": "Selective attention, rather than uniform slowness", "note": "rather than 再次纠偏；前项才是真正原则，后项是被否定的误解。", "side": "left"}
+      ]
+    },
+    {
+      "id": "p6",
+      "original": "The larger goal is not to decorate a page with colors. It is to build a traceable account of how language produces meaning, so that a reader can revisit the article and recover the reasoning. When highlights, margin notes, translations, and summaries all point back to exact words, the notebook becomes a map of understanding rather than a collection of fragments.",
+      "translation": "更大的目标并不是用颜色装饰页面，而是建立一份可追溯的说明，呈现语言如何产生意义，使读者日后重读文章时能够恢复其推理过程。当高亮、页边注、翻译和总结都指回确切词句时，笔记本便会成为理解的地图，而非零散片段的集合。",
+      "main_idea": "精读笔记的价值在于让理解过程可追溯。",
+      "role": "收束全文，将各项方法统一到可追溯理解这一目标。",
+      "logic": "否定表面目标 -> 提出深层目标 -> 条件结果 -> 隐喻总结。",
+      "annotations": [
+        {"id": "p6-a1", "type": "logic", "start": 26, "end": 53, "quote": "decorate a page with colors", "note": "not to ... It is to ... 构成否定—肯定框架，先排除表面目标。", "side": "left"},
+        {"id": "p6-a2", "type": "difficult_word", "start": 72, "end": 89, "quote": "traceable account", "note": "traceable：可追溯的；account 在此为系统说明，不是“账户”。", "side": "right"},
+        {"id": "p6-a3", "type": "collocation", "start": 255, "end": 280, "quote": "point back to exact words", "note": "point back to：回指；强调每条笔记都能定位到原文证据。", "side": "left"},
+        {"id": "p6-a4", "type": "expression", "start": 303, "end": 325, "quote": "a map of understanding", "note": "核心隐喻：笔记展示理解路径，而不只是堆放结果。", "side": "right"},
+        {"id": "p6-a5", "type": "expression", "start": 338, "end": 363, "quote": "a collection of fragments", "note": "与 map 对照：fragment 强调彼此割裂、无法还原推理的碎片。", "side": "left"}
+      ]
+    }
+  ],
+  "global_summary": {
+    "main_idea": "慢读不是机械放慢速度，而是通过词义、句法、翻译对照和选择性注意，建立一条能够回到原文证据的理解路径。",
+    "structure": "问题背景与定义 -> 词汇精度 -> 句法主干 -> 翻译对照 -> 回应误解 -> 目标升华。",
+    "author_attitude": "理性而鼓励；承认效率需求，同时主张在关键位置主动减速。",
+    "reflection": "你的笔记中，哪些颜色真正指向了推理证据，哪些只是让页面看起来更忙？"
+  }
+}

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="240" viewBox="0 0 1200 240" role="img" aria-labelledby="title desc">
+  <title id="title">Foreign Reading Notes · 英文外刊精读</title>
+  <desc id="desc">An annotated page pairs On paper with In practice to reveal the turn in the argument.</desc>
+  <defs>
+    <pattern id="rules" patternUnits="userSpaceOnUse" width="540" height="47">
+      <path d="M0 46.5H540" stroke="#b3c2c1" stroke-width=".85" opacity=".54"/>
+    </pattern>
+    <linearGradient id="ink" x2="1" y2=".35">
+      <stop stop-color="#0c292d"/>
+      <stop offset="1" stop-color="#194743"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="240" fill="url(#ink)"/>
+  <g transform="translate(52 36)" fill="none" stroke="#f1bc75" stroke-width="2" stroke-linejoin="round">
+    <path d="M0 2q9-2 17 4Q25 0 34 2v22q-8-2-17 4Q8 22 0 24Z M17 6v22"/>
+    <path d="M5 9l7 2m-7 4 7 2m10-6 7-2m-7 8 7-2" stroke-width="1.5"/>
+  </g>
+  <text x="103" y="57" font-family="Arial, sans-serif" font-size="16" letter-spacing="3.8" font-weight="bold" fill="#f1bc75">CODEX SKILL</text>
+  <path d="M270 51h64" stroke="#80a199"/>
+  <text x="353" y="57" font-family="Arial, sans-serif" font-size="16" letter-spacing="3.3" fill="#bed5cb">ENGLISH / 中文</text>
+  <text x="49" y="139" font-family="Georgia, 'Times New Roman', serif" font-size="68" letter-spacing="-2" fill="#fffaf0" textLength="642" lengthAdjust="spacingAndGlyphs">Foreign Reading <tspan font-style="italic" fill="#f7c88a">Notes</tspan></text>
+  <text x="54" y="195" font-family="'Noto Serif CJK SC', SimSun, 'Songti SC', serif" font-size="24" letter-spacing="3.2" fill="#f8f5e9">英文外刊精读</text>
+  <path d="M243 186h36" stroke="#80a199"/>
+  <text x="301" y="194" font-family="'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="19" letter-spacing="1.8" fill="#c2d8ce">双语对照 · 页边批注 · PDF 排版</text>
+  <path d="M730 30 1175-20 1210 260 774 269Z" fill="#0b2928" opacity=".47"/>
+  <path d="M733 16 1200-29V240H783Z" fill="#eebc75"/>
+  <g transform="translate(753 23) rotate(-5)">
+    <rect width="520" height="330" fill="#fbf8ed"/>
+    <rect width="520" height="330" fill="url(#rules)"/>
+    <path d="M36 0v310" stroke="#e6a79c" stroke-width="1.6"/>
+    <g font-family="Georgia, 'Times New Roman', serif" fill="#1b3737" font-size="25">
+      <path d="M58 62l110-2 1 23-111 2Z" fill="#f7d991"/>
+      <path d="M57 156l125-2 1 23-126 1Z" fill="#b2e0cf"/>
+      <text x="60" y="80" textLength="224" lengthAdjust="spacingAndGlyphs">On paper, the hospital</text>
+      <text x="60" y="127" textLength="143" lengthAdjust="spacingAndGlyphs">is well served.</text>
+      <text x="60" y="174" textLength="226" lengthAdjust="spacingAndGlyphs">In practice, the nurses</text>
+      <text x="60" y="221">who keep it running</text>
+      <text x="60" y="268">have just missed the bus.</text>
+    </g>
+    <g fill="none" stroke="#c15946" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M84 133q65-6 103 0m-83 4q30-4 66-1"/>
+      <path d="M300 65q22 1 22 22t18 27q-18 6-18 27t-22 26"/>
+    </g>
+    <text x="349" y="124" font-size="25" font-family="KaiTi, STKaiti, 'Noto Serif CJK SC', serif" fill="#b54834">转折</text>
+  </g>
+</svg>
