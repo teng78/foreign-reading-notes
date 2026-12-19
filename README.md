@@ -1,8 +1,8 @@
-![Foreign Reading Notes · 英文外刊精读 Codex Skill，双语对照、页边批注与 PDF 排版](docs/masthead.svg)
+[![Foreign Reading Notes · 英文外刊精读。用双语对照与页边批注读懂文章。](docs/masthead.svg)](output/showcase/last-bus.png)
 
-**Foreign Reading Notes** 是为中文读者设计的英文外刊精读 Skill。把一篇英文交给 Codex，得到一份可以打印、圈画、反复读的 A4 双语讲义。译文紧跟原段，批注沿着细线指回原词，读到最后一页，还能回看作者是怎样说服你的。
+**Foreign Reading Notes** 是一个 Codex Skill，能把英文外刊做成可以打印、圈画的 A4 双语讲义。Codex 逐段翻译、拆解长难句，Typst 把七类批注排在页边，用细线连回原词。读到最后一页，还能回看作者怎样一步步展开论证。
 
-[看高清样张](output/showcase/last-bus.png)　·　[试读原文](input/demo-last-bus.md)　·　[快速开始](#快速开始)　·　[查看 Skill](.agents/skills/foreign-reading-notes/SKILL.md)
+[看《The Last Bus》高清样张](output/showcase/last-bus.png) · [读英文原稿](input/demo-last-bus.md) · [生成第一份 PDF](#快速开始) · [查看 Skill](.agents/skills/foreign-reading-notes/SKILL.md)
 
 ## 末班车比护士下班早五分钟，为什么还说医院交通便利？
 
