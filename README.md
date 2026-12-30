@@ -1,22 +1,22 @@
-[![Foreign Reading Notes · 英文外刊精读。用双语对照与页边批注读懂文章。](docs/masthead.svg)](output/showcase/last-bus.png)
+[![Foreign Reading Notes · 英文外刊精读。页边的「转折」把 On paper 和 In practice 连起来。](docs/masthead.svg)](output/showcase/last-bus.png)
 
-**Foreign Reading Notes** 是一个 Codex Skill，能把英文外刊做成可以打印、圈画的 A4 双语讲义。Codex 逐段翻译、拆解长难句，Typst 把七类批注排在页边，用细线连回原词。读到最后一页，还能回看作者怎样一步步展开论证。
+读英文文章时，单词都认识，却说不清作者在哪一句转了弯？**Foreign Reading Notes** 把英文原文排成可打印的 A4 双语讲义。Codex 逐段翻译、拆句，Typst 把批注连到原词，篇末再用「全文回看」串起论证。
 
-[看《The Last Bus》高清样张](output/showcase/last-bus.png) · [读英文原稿](input/demo-last-bus.md) · [生成第一份 PDF](#快速开始) · [查看 Skill](.agents/skills/foreign-reading-notes/SKILL.md)
+[放大看讲义](output/showcase/last-bus.png) · [读英文原稿](input/demo-last-bus.md) · [用样例生成 PDF](#快速开始) · [用自己的文章](#换成自己的文章) · [查看 Codex Skill](.agents/skills/foreign-reading-notes/SKILL.md)
+
+[![原创短文 The Last Bus 的 PDF 实排样张。第一段左栏解释 well served，右栏标出 On paper 的转折。每段下方有译文与段落作用，末尾有全文回看。](output/showcase/last-bus.png)](output/showcase/last-bus.png)
+
+*《The Last Bus》是仓库自带的原创短文，共 4 段、10 条批注，覆盖 7 类知识点。图中省略了 PDF 下方的留白和页脚。* [查看逐段译文与批注](input/demo-last-bus.analysis.json)
 
 ## 末班车比护士下班早五分钟，为什么还说医院交通便利？
 
-下面是原创示例 *The Last Bus* 的第一段。先读一遍，留意 **well served**。
+先读第一段，想想 **well served** 在这里怎么翻。再从样张左栏的紫色批注读到右栏的绿色批注。
 
 > The last bus leaves the hospital at 9:55 p.m. The evening shift ends at ten. On paper, the hospital is well served. In practice, the nurses who keep it running have just missed the bus.
 
 **译文**　末班车晚上九点五十五分从医院发车。晚班十点才结束。单看线路图，医院的公交很方便。可到了下班时，维持医院运转的护士们刚好错过了末班车。
 
-这里的 *serve* 是公交线路「途经、服务于某地」的意思。真正改变句意的是前面的 *On paper*。地图上有站点，时刻表上却差了五分钟。读到 *In practice*，你才知道作者关心的是谁能坐上这班车。
-
-[![《The Last Bus》真实排版效果。左右页边批注指向英文原词，段下附译文和逻辑分析，末尾回看全文。](output/showcase/last-bus.png)](output/showcase/last-bus.png)
-
-*完整短文共 4 段、10 条批注，覆盖 7 类知识点。上图截自实际生成的 PDF，省略了下方留白和个人页脚。* [打开这篇的分析数据](input/demo-last-bus.analysis.json)
+这里的 *serve* 指公交线路途经某地。*On paper* 限定了「交通便利」这个判断。从线路图看，医院门口就有车站。读到 *In practice*，再对照开头的两个时刻，才发现下班的护士差了五分钟，根本赶不上。
 
 ## 一篇文章，读三遍
 
@@ -24,20 +24,22 @@
 | :--- | :--- | :--- |
 | **第一遍，读懂语境** | 对照逐段译文，辨认难词、熟词僻义和常见搭配。 | *miss the bus* 既能指错过公交，也能指错失良机。下文恰好谈到了工作机会。 |
 | **第二遍，拆开句子** | 沿页边批注找到主干、从句和可以借用的表达。 | *What it cannot tell us* 作主语，*is* 后接表语从句 *who can catch it*。从 *where* 换到 *who*，视角也变了。 |
-| **第三遍，读出立场** | 把段落作用、逻辑转折和结尾的思考题串起来。 | 文章从五分钟的错位写到一小时的车费。若末班车推迟十分钟，另一端又有谁会错过换乘？ |
+| **第三遍，读出立场** | 把段落作用、逻辑转折和结尾的思考题串起来。 | 错过五分钟，打车回家可能要花掉一小时的工资。若末班车推迟十分钟，另一端又有谁会错过换乘？ |
 
 写作时还能把第三段的 **put A within reach of B** 拿出来用。比如 *A scholarship can put a university education within reach of a student from a low-income family.* 一笔奖学金，就可能让低收入家庭的孩子有机会读大学。
 
 ## 快速开始
 
-### 1. 在 Windows 上准备环境
+**只想试排版**，可以直接用仓库里的[英文原稿](input/demo-last-bus.md)和[分析文件](input/demo-last-bus.analysis.json)，无需调用模型。**想精读新文章**，用 Codex 打开整个仓库，让 Skill 调用当前模型分析，无需另配 OpenAI API Key。
 
-需要 **Codex、Python 3.12、Typst 和 Poppler**。本项目用 Typst 0.15.1 测试。请让 `pdftoppm` 和 `pdfinfo` 在终端里可用，并保留系统中的中文字体，如微软雅黑、宋体和楷体。
+### 在 Windows 上准备环境
+
+需要 **Python 3.12、Typst 和 Poppler**。本项目用 Typst 0.15.1 测试。请让 `pdftoppm` 和 `pdfinfo` 在终端里可用，并保留系统中的中文字体，如微软雅黑、宋体和楷体。首次编译需要联网下载 Typst 的 Deixis 包。
 
 ```powershell
 git clone https://github.com/teng78/foreign-reading-notes.git
 cd foreign-reading-notes
-# 如果还没装 Typst，执行下一行后重新打开终端
+# 如果还没装 Typst，执行下一行后重新打开终端，回到仓库根目录
 winget install --id Typst.Typst --exact
 python -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt
@@ -46,19 +48,54 @@ pdftoppm -v
 pdfinfo -v
 ```
 
-首次编译需要联网下载 Typst 的 Deixis 包。**用 Codex 当前模型做精读，无需另配 OpenAI API Key。** Python 负责提取、校验和排版。已有分析文件时，可以直接复现讲义。
+### 复现样例
 
-### 2. 在 Codex 里打开整个仓库
+在仓库根目录打开 PowerShell。先生成一页样张，确认报告里的 `status` 为 `pass`。打开检查图，沿第一段的连线看 **well served** 是否指向左栏的「熟词僻义」。
 
-Skill、脚本和模板配套使用。把下面这句发给 Codex，就可以先用随仓库提供的样例试跑。
+```powershell
+$py = ".\.venv\Scripts\python.exe"
+$article = "input/demo-last-bus.md"
+$analysis = "input/demo-last-bus.analysis.json"
+$proof = "tmp/last-bus/sample"
+$full = "output/last-bus/full"
+
+& $py scripts/foreign_reading_notes.py --stage render `
+  --input $article --analysis-json $analysis `
+  --output-dir $proof --density dense --style colorful `
+  --sample-pages 1 --output-name sample-one-page.pdf
+& $py scripts/verify_pdf.py --pdf "$proof/sample-one-page.pdf" `
+  --analysis "$proof/analysis.json" --output-dir "$proof/qa" --expected-pages 1
+Invoke-Item "$proof/qa/pages/page-1.png"
+```
+
+在同一窗口接着生成成品。这篇短文的样张和成品都是一页，区别在第四段下方。成品多了「全文回看」，可以对照它检查自己有没有读出作者的立场。
+
+```powershell
+& $py scripts/foreign_reading_notes.py --stage render `
+  --input $article --analysis-json $analysis `
+  --output-dir $full --density dense --style colorful `
+  --output-name full-reading-notes.pdf
+& $py scripts/verify_pdf.py --pdf "$full/full-reading-notes.pdf" `
+  --analysis "$full/analysis.json" --output-dir "$full/qa"
+Invoke-Item "$full/full-reading-notes.pdf"
+```
+
+成品在 `output/last-bus/full/full-reading-notes.pdf`。同目录还有排版源文件、`render.sha256`、编译日志、`qa/verification-report.json` 和 `qa/pages/` 下的逐页检查图。要运行测试，执行 `& $py -m unittest discover -s tests -v`。
+
+<details>
+<summary>在 Codex 里用一句话复现同一份讲义</summary>
+
+用 Codex 打开整个仓库，发送下面的提示。
 
 ```text
 使用 $foreign-reading-notes，读取 input/demo-last-bus.md 和配套的
-input/demo-last-bus.analysis.json，用 colorful 风格先检查一页样张，
+input/demo-last-bus.analysis.json，用 colorful 风格、dense 密度先检查一页样张，
 再生成完整 PDF。请逐页检查批注和译文，把成品放到 output/last-bus/。
 ```
 
-### 3. 换成自己的文章
+</details>
+
+### 换成自己的文章
 
 把 TXT、Markdown 或 DOCX 放进 `input/`。例如，保存为 `input/article.docx` 后发送下面的提示。
 
@@ -83,40 +120,15 @@ input/demo-last-bus.analysis.json，用 colorful 风格先检查一页样张，
 | 排版 | `layout.json` 单独记录排版信息。Typst 按实际高度分页，Deixis 负责高亮、曲线与左右边注。先出一页样张，再排全文。 |
 | 验收 | 检查 A4 尺寸、空白页、边界、页脚、原文顺序和中文提取情况，输出检查报告与逐页 PNG。连线是否拥挤、译文是否贴切，仍需逐页审读。 |
 
-<details>
-<summary><strong>直接复现样例 PDF（无需调用模型）</strong></summary>
-
-完成环境准备后，在仓库根目录打开 PowerShell。以下命令直接复用已校对的分析。先生成样张，打开检查图，确认边注清晰。
-
-```powershell
-$py = ".\.venv\Scripts\python.exe"
-$article = "input/demo-last-bus.md"
-$analysis = "input/demo-last-bus.analysis.json"
-$proof = "tmp/last-bus/sample"
-$full = "output/last-bus/full"
-
-& $py scripts/foreign_reading_notes.py --stage render --input $article --analysis-json $analysis --output-dir $proof --density dense --style colorful --sample-pages 1 --output-name sample-one-page.pdf
-& $py scripts/verify_pdf.py --pdf "$proof/sample-one-page.pdf" --analysis "$proof/analysis.json" --output-dir "$proof/qa" --expected-pages 1
-Invoke-Item "$proof/qa/pages/page-1.png"
-```
-
-确认报告显示 `pass` 且样张无误后，生成含「全文回看」的成品。
-
-```powershell
-& $py scripts/foreign_reading_notes.py --stage render --input $article --analysis-json $analysis --output-dir $full --density dense --style colorful --output-name full-reading-notes.pdf
-& $py scripts/verify_pdf.py --pdf "$full/full-reading-notes.pdf" --analysis "$full/analysis.json" --output-dir "$full/qa"
-Invoke-Item "$full/qa/pages"
-```
-
-成品在 `output/last-bus/full/full-reading-notes.pdf`。同目录还有排版源文件、`render.sha256`、编译日志和 `qa/verification-report.json`。要运行测试，执行 `& $py -m unittest discover -s tests -v`。
-
-</details>
+想看看一条批注怎样落在纸上？在[示例分析](input/demo-last-bus.analysis.json)里找 `p1-a2`。第一段的 `original[103:114]` 正好取出 `well served`，`side` 决定它排在左栏，`note` 就是连线末端的释义。只改释义时，保留原文和位置，重新排版即可。
 
 <details>
 <summary><strong>为新文章准备分析文件</strong></summary>
 
 ```powershell
-.\.venv\Scripts\python.exe scripts/foreign_reading_notes.py --stage prepare --input input/article.docx --output-dir output/article/prepared --density balanced --style colorful
+.\.venv\Scripts\python.exe scripts/foreign_reading_notes.py --stage prepare `
+  --input input/article.docx --output-dir output/article/prepared `
+  --density balanced --style colorful
 ```
 
 让 Codex 读取生成的 `article.json` 与 `analysis-request.md`，按[分析约定](.agents/skills/foreign-reading-notes/references/analysis-contract.md)和 [JSON Schema](references/analysis-schema.json) 生成 `output/article/analysis.json`。将上方复现命令中的原文、分析、样张和成品路径一起替换后，再依次排版和验收。
